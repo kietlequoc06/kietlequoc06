@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="236" viewBox="0 0 630 236" role="img" aria-label="BinarySearchTreeVisualizer — Java Swing application for visualizing and exploring Binary Search Tree operations (insert, search highlight, delete, traversal).">
+  <title>BinarySearchTreeVisualizer — Java Swing application for visualizing and exploring Binary Search Tree operations (insert, search highlight, delete, traversal).</title>
+  <style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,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') format('woff2');}
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+    .phead {
+      animation: p-in 11.65s ease-in-out infinite;
+    }
+    .pdesc {
+      animation: p-in 11.65s ease-in-out infinite;
+    }
+    .pfoot, .ptag {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: p-pop 11.65s ease-in-out infinite;
+    }
+    .pbar {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: p-pop 11.65s ease-in-out infinite;
+    }
+    @keyframes p-in {
+      0%, 2% { opacity: 0; transform: translateY(5px); }
+      8%, 84% { opacity: 1; transform: translateY(0); }
+      90%, 100% { opacity: 0; transform: translateY(5px); }
+    }
+    @keyframes p-pop {
+      0%, 2% { opacity: 0; transform: scale(0.45); }
+      7% { opacity: 1; transform: scale(1.06); }
+      10%, 84% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.45); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="628" height="234" rx="16" fill="#FBF5F1" stroke="#E8D6CC" stroke-width="2"/>
+
+  <!-- Top row: pixel repo icon, title, external arrow -->
+  <g class="phead" style="animation-delay:0.08s">
+    <rect x="32" y="29" width="18" height="18" rx="4.5" fill="#EFE3DC" stroke="#C85A32" stroke-width="1.4"/>
+    <rect x="37" y="34" width="8" height="8" rx="1.8" fill="#8F3416"/>
+    <text x="60" y="44" font-size="17.5" font-weight="700" fill="#24120C">BinarySearchTreeVisualizer</text>
+    
+    <!-- Minimal square arrow-up-right -->
+    <g fill="none" stroke="#7C6055" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M585 43L596 32M588 32h8v8"/>
+    </g>
+  </g>
+  <line x1="32" y1="58" x2="598" y2="58" stroke="#E8D6CC" stroke-width="1.2"/>
+
+  <!-- Description -->
+  <g>
+    <text class="pdesc" x="32" y="84" font-size="13.2" font-weight="400" fill="#7C6055" style="animation-delay:0.28s">Java Swing application for visualizing and exploring Binary Search</text>
+    <text class="pdesc" x="32" y="105" font-size="13.2" font-weight="400" fill="#7C6055" style="animation-delay:0.36s">Tree operations (insert, search highlight, delete, traversal).</text>
+  </g>
+
+  <!-- Language & Tags -->
+  
+    <g class="pfoot" style="animation-delay:0.55s">
+      <rect x="32" y="180" width="11" height="11" rx="3" fill="#b07219"/>
+      <text x="50" y="190" font-size="13" font-weight="700" fill="#24120C">Java</text>
+    </g>
+  
+    <g class="ptag" style="animation-delay:0.62s">
+      <rect x="347" y="173" width="96" height="24" rx="6" fill="#EFE3DC" stroke="#E8D6CC" stroke-width="1.2"/>
+      <text x="395" y="189" text-anchor="middle" font-size="11.5" font-weight="700" fill="#24120C">Java Swing</text>
+    </g>
+
+    <g class="ptag" style="animation-delay:0.72s">
+      <rect x="451" y="173" width="43" height="24" rx="6" fill="#EFE3DC" stroke="#E8D6CC" stroke-width="1.2"/>
+      <text x="472.5" y="189" text-anchor="middle" font-size="11.5" font-weight="700" fill="#24120C">DSA</text>
+    </g>
+
+    <g class="ptag" style="animation-delay:0.82s">
+      <rect x="502" y="173" width="96" height="24" rx="6" fill="#EFE3DC" stroke="#E8D6CC" stroke-width="1.2"/>
+      <text x="550" y="189" text-anchor="middle" font-size="11.5" font-weight="700" fill="#24120C">Algorithms</text>
+    </g>
+
+  <!-- Bottom pixel ripple bar -->
+  <g>
+    <rect class="pbar" x="32" y="216" width="12" height="5" rx="1.5" fill="#E58C64" style="animation-delay:0.150s"/>
+    <rect class="pbar" x="50" y="216" width="12" height="5" rx="1.5" fill="#C85A32" style="animation-delay:0.182s"/>
+    <rect class="pbar" x="68" y="216" width="12" height="5" rx="1.5" fill="#8F3416" style="animation-delay:0.214s"/>
+    <rect class="pbar" x="86" y="216" width="12" height="5" rx="1.5" fill="#F2C3AC" style="animation-delay:0.246s"/>
+    <rect class="pbar" x="104" y="216" width="12" height="5" rx="1.5" fill="#E58C64" style="animation-delay:0.278s"/>
+    <rect class="pbar" x="122" y="216" width="12" height="5" rx="1.5" fill="#C85A32" style="animation-delay:0.310s"/>
+    <rect class="pbar" x="140" y="216" width="12" height="5" rx="1.5" fill="#8F3416" style="animation-delay:0.342s"/>
+    <rect class="pbar" x="158" y="216" width="12" height="5" rx="1.5" fill="#F2C3AC" style="animation-delay:0.374s"/>
+    <rect class="pbar" x="176" y="216" width="12" height="5" rx="1.5" fill="#E58C64" style="animation-delay:0.406s"/>
+    <rect class="pbar" x="194" y="216" width="12" height="5" rx="1.5" fill="#C85A32" style="animation-delay:0.438s"/>
+    <rect class="pbar" x="212" y="216" width="12" height="5" rx="1.5" fill="#8F3416" style="animation-delay:0.470s"/>
+    <rect class="pbar" x="230" y="216" width="12" height="5" rx="1.5" fill="#F2C3AC" style="animation-delay:0.502s"/>
+    <rect class="pbar" x="248" y="216" width="12" height="5" rx="1.5" fill="#E58C64" style="animation-delay:0.534s"/>
+    <rect class="pbar" x="266" y="216" width="12" height="5" rx="1.5" fill="#C85A32" style="animation-delay:0.566s"/>
+    <rect class="pbar" x="284" y="216" width="12" height="5" rx="1.5" fill="#8F3416" style="animation-delay:0.598s"/>
+    <rect class="pbar" x="302" y="216" width="12" height="5" rx="1.5" fill="#F2C3AC" style="animation-delay:0.630s"/>
+    <rect class="pbar" x="320" y="216" width="12" height="5" rx="1.5" fill="#E58C64" style="animation-delay:0.662s"/>
+    <rect class="pbar" x="338" y="216" width="12" height="5" rx="1.5" fill="#C85A32" style="animation-delay:0.694s"/>
+    <rect class="pbar" x="356" y="216" width="12" height="5" rx="1.5" fill="#8F3416" style="animation-delay:0.726s"/>
+    <rect class="pbar" x="374" y="216" width="12" height="5" rx="1.5" fill="#F2C3AC" style="animation-delay:0.758s"/>
+    <rect class="pbar" x="392" y="216" width="12" height="5" rx="1.5" fill="#E58C64" style="animation-delay:0.790s"/>
+    <rect class="pbar" x="410" y="216" width="12" height="5" rx="1.5" fill="#C85A32" style="animation-delay:0.822s"/>
+    <rect class="pbar" x="428" y="216" width="12" height="5" rx="1.5" fill="#8F3416" style="animation-delay:0.854s"/>
+    <rect class="pbar" x="446" y="216" width="12" height="5" rx="1.5" fill="#F2C3AC" style="animation-delay:0.886s"/>
+    <rect class="pbar" x="464" y="216" width="12" height="5" rx="1.5" fill="#E58C64" style="animation-delay:0.918s"/>
+    <rect class="pbar" x="482" y="216" width="12" height="5" rx="1.5" fill="#C85A32" style="animation-delay:0.950s"/>
+    <rect class="pbar" x="500" y="216" width="12" height="5" rx="1.5" fill="#8F3416" style="animation-delay:0.982s"/>
+    <rect class="pbar" x="518" y="216" width="12" height="5" rx="1.5" fill="#F2C3AC" style="animation-delay:1.014s"/>
+    <rect class="pbar" x="536" y="216" width="12" height="5" rx="1.5" fill="#E58C64" style="animation-delay:1.046s"/>
+    <rect class="pbar" x="554" y="216" width="12" height="5" rx="1.5" fill="#C85A32" style="animation-delay:1.078s"/>
+    <rect class="pbar" x="572" y="216" width="12" height="5" rx="1.5" fill="#8F3416" style="animation-delay:1.110s"/>
+    <rect class="pbar" x="590" y="216" width="12" height="5" rx="1.5" fill="#F2C3AC" style="animation-delay:1.142s"/>
+  </g>
+</svg>

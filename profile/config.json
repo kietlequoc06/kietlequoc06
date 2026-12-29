@@ -1,0 +1,146 @@
+{
+  "username": "kietlequoc06",
+  "headerName": "KIET QUOC",
+  "role": "Software Engineering student specializing in backend architecture, system design, and DSA.",
+  "location": "Can Tho, Vietnam",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "x": 0.0,
+      "y": 0.0,
+      "size": 0.78
+    }
+  },
+  "about": [
+    {
+      "date": "Dec 2026",
+      "message": "building Bookstore-POS System (.NET 8, WPF MVVM) & MyPortfolio"
+    },
+    {
+      "date": "Dec 2026",
+      "message": "learning .NET 8 Web API, SQL Server & preparing for software engineering interviews"
+    },
+    {
+      "date": "Dec 2026",
+      "message": "updated BinarySearchTreeVisualizer & DSABlog on GitHub (Java, DSA)"
+    },
+    {
+      "date": "2025",
+      "message": "built Java desktop & web apps (Swing, Servlets/JSP, SQL Server)"
+    },
+    {
+      "date": "2024",
+      "message": "started Software Engineering at FPT University Can Tho"
+    }
+  ],
+  "stack": [
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET 8", "icon": "dotnet" },
+    { "name": "ASP.NET Core", "icon": "aspnet" },
+    { "name": "Java", "icon": "java" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "SQL", "icon": "sql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "SQL Server", "icon": "sqlserver" },
+    { "name": "EF Core", "icon": "efcore" },
+    { "name": "WPF", "icon": "wpf" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css3" },
+    { "name": "Apache Tomcat", "icon": "apachetomcat" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Visual Studio", "icon": "visualstudio" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+  "projects": [
+    {
+      "slug": "bookstore-pos",
+      "name": "Bookstore-POS System",
+      "repo": "NewProject",
+      "url": "https://github.com/kietlequoc06/NewProject",
+      "description": "Desktop POS and bookstore management app built with .NET 8, WPF MVVM, EF Core 8, SQLite, Gemini AI recommendations with fallback, and GitHub Actions CI/CD (391 passing tests).",
+      "language": "C#",
+      "tags": [".NET 8", "WPF MVVM", "EF Core 8"]
+    },
+    {
+      "slug": "bst-visualizer",
+      "name": "BinarySearchTreeVisualizer",
+      "repo": "BinarySearchTreeVisualizer",
+      "url": "https://github.com/kietlequoc06/BinarySearchTreeVisualizer",
+      "description": "Java Swing application for visualizing and exploring Binary Search Tree operations (insert, search highlight, delete, traversal).",
+      "language": "Java",
+      "tags": ["Java Swing", "DSA", "Algorithms"]
+    },
+    {
+      "slug": "dsablog",
+      "name": "DSABlog",
+      "repo": "DSABlog",
+      "url": "https://github.com/kietlequoc06/DSABlog",
+      "description": "Java-based web application for sharing and exploring Data Structures and Algorithms, built with Servlets, JSP, DAO pattern, and SQL Server.",
+      "language": "Java",
+      "tags": ["Servlet/JSP", "SQL Server", "DSA"]
+    },
+    {
+      "slug": "my-portfolio",
+      "name": "MyPortfolio",
+      "repo": "MyPortfolio",
+      "url": "https://github.com/kietlequoc06/MyPortfolio",
+      "description": "Personal developer portfolio (work in progress).",
+      "language": "auto",
+      "fallbackStatus": "In progress",
+      "tags": ["Portfolio", "Web", "WIP"]
+    }
+  ],
+  "links": [
+    {
+      "slug": "codeforces",
+      "label": "Codeforces",
+      "display": "kiet.le.quoc06",
+      "url": "https://codeforces.com/profile/kiet.le.quoc06",
+      "icon": "codeforces"
+    },
+    {
+      "slug": "github",
+      "label": "GitHub",
+      "display": "kietlequoc06",
+      "url": "https://github.com/kietlequoc06",
+      "icon": "github"
+    },
+    {
+      "slug": "linkedin",
+      "label": "LinkedIn",
+      "display": "in/kietlequoc06",
+      "url": "https://www.linkedin.com/in/kietlequoc06/",
+      "icon": "linkedin"
+    },
+    {
+      "slug": "email",
+      "label": "Email",
+      "display": "kiet.le.quoc06@gmail.com",
+      "url": "mailto:kiet.le.quoc06@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "palette": {
+    "name": "Terracotta",
+    "light": {
+      "card": "#FBF5F1",
+      "border": "#E8D6CC",
+      "text": "#24120C",
+      "secondary": "#7C6055",
+      "squares": ["#EFE3DC", "#F2C3AC", "#E58C64", "#C85A32", "#8F3416"]
+    },
+    "dark": {
+      "card": "#140E0C",
+      "border": "#33211B",
+      "text": "#FBF5F1",
+      "secondary": "#B09488",
+      "squares": ["#241814", "#592616", "#943E1E", "#C85A32", "#EE8456"]
+    }
+  }
+}
