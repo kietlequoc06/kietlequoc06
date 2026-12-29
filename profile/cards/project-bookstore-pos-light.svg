@@ -67,7 +67,7 @@
   <!-- Language & Tags -->
   
     <g class="pfoot" style="animation-delay:0.55s">
-      <rect x="32" y="180" width="11" height="11" rx="3" fill="#7355dd"/>
+      <rect x="32" y="180" width="11" height="11" rx="3" fill="#178600"/>
       <text x="50" y="190" font-size="13" font-weight="700" fill="#24120C">C#</text>
     </g>
   

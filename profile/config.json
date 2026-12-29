@@ -5,11 +5,7 @@
   "location": "Can Tho, Vietnam",
   "avatar": {
     "path": "profile/avatar.jpg",
-    "crop": {
-      "x": 0.0,
-      "y": 0.0,
-      "size": 0.78
-    }
+    "gridSize": 48
   },
   "about": [
     {

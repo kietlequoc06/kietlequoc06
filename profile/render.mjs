@@ -97,11 +97,16 @@ async function renderHeaderCard(config, avatarData, mode) {
   const usedText = [config.headerName, ...roleLines, locationText, handleText, '·'].join(' ');
   const fontCss = await buildEmbeddedFontCss(ROOT, usedText, [400, 700]);
 
-  // Avatar 40x40 grid on the left
-  const avStartX = 40;
-  const avStartY = 38;
-  const avPitch = 8.6;
-  const avSize = 6.8;
+  // Avatar pixel grid on the left (scales cleanly inside the 366x366 frame for 40x40, 48x48, etc.)
+  const avFrameInner = 344;
+  const avPitch = avFrameInner / avatarData.size;
+  const avGap = Math.max(1.2, Number((avPitch * 0.21).toFixed(2)));
+  const avSize = Number((avPitch - avGap).toFixed(2));
+  const avRx = Number(Math.max(1.1, avSize * 0.23).toFixed(2));
+  const avTotalSpan = (avatarData.size - 1) * avPitch + avSize;
+  const avStartX = 28 + (366 - avTotalSpan) / 2;
+  const avStartY = 26 + (366 - avTotalSpan) / 2;
+  const avDelayStep = 1.44 / Math.max(1, (avatarData.size - 1) * 2);
   const avRects = [];
 
   for (let r = 0; r < avatarData.size; r++) {
@@ -111,13 +116,13 @@ async function renderHeaderCard(config, avatarData, mode) {
       const y = (avStartY + r * avPitch).toFixed(1);
       if (level === null) {
         avRects.push(
-          `<rect x="${x}" y="${y}" width="${avSize}" height="${avSize}" rx="1.6" fill="${theme.squares[0]}" opacity="0.55"/>`
+          `<rect x="${x}" y="${y}" width="${avSize}" height="${avSize}" rx="${avRx}" fill="${theme.squares[0]}" opacity="0.55"/>`
         );
       } else {
         const fill = avatarShadeColor(level, mode);
-        const delay = ((r + c) * 0.018).toFixed(3);
+        const delay = ((r + c) * avDelayStep).toFixed(3);
         avRects.push(
-          `<rect class="av" x="${x}" y="${y}" width="${avSize}" height="${avSize}" rx="1.6" fill="${fill}" style="animation-delay:${delay}s"/>`
+          `<rect class="av" x="${x}" y="${y}" width="${avSize}" height="${avSize}" rx="${avRx}" fill="${fill}" style="animation-delay:${delay}s"/>`
         );
       }
     }
@@ -1431,7 +1436,7 @@ async function main() {
   const config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
   const data = await loadGitHubData(config);
   const avatarPath = path.resolve(ROOT, config.avatar?.path || 'profile/avatar.jpg');
-  const avatarData = await processAvatarGrid(avatarPath, config.avatar?.crop, 40);
+  const avatarData = await processAvatarGrid(avatarPath, config.avatar, 48);
 
   await mkdir(CARDS_DIR, { recursive: true });
 
