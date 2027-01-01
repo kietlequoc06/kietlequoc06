@@ -46,7 +46,7 @@
       <rect x="44" y="35" width="6" height="6" rx="1.5" fill="#F2C3AC"/>
     </g>
     <text x="60" y="39" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#24120C">GITHUB STATS</text>
-    <text x="594" y="39" text-anchor="end" font-size="12.5" font-weight="700" fill="#7C6055">0 followers</text>
+    <text x="594" y="39" text-anchor="end" font-size="12.5" font-weight="700" fill="#7C6055">1 followers</text>
   </g>
   <line x1="36" y1="58" x2="594" y2="58" stroke="#E8D6CC" stroke-width="1.5"/>
 
