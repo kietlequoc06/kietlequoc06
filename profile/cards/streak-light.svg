@@ -56,7 +56,7 @@
       <rect x="46" y="33" width="6" height="6" rx="1.5" fill="#F2C3AC"/>
     </g>
     <text x="62" y="37" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#24120C">CONTRIBUTION GRAPH &amp; STREAK</text>
-    <text x="1240" y="37" text-anchor="end" font-size="12.5" font-weight="700" fill="#7C6055">Dec 28, 2025 – Jan 1, 2027</text>
+    <text x="1240" y="37" text-anchor="end" font-size="12.5" font-weight="700" fill="#7C6055">Dec 28, 2025 – Jan 2, 2027</text>
   </g>
   <line x1="38" y1="54" x2="1240" y2="54" stroke="#E8D6CC" stroke-width="1.5"/>
 
@@ -452,6 +452,7 @@
     <rect class="gd" x="826.0" y="129.5" width="11.5" height="11.5" rx="2.4" fill="#EFE3DC" style="animation-delay:1.432s"/>
     <rect class="gd" x="826.0" y="144.0" width="11.5" height="11.5" rx="2.4" fill="#EFE3DC" style="animation-delay:1.432s"/>
     <rect class="gd" x="826.0" y="158.5" width="11.5" height="11.5" rx="2.4" fill="#EFE3DC" style="animation-delay:1.432s"/>
+    <rect class="gd" x="826.0" y="173.0" width="11.5" height="11.5" rx="2.4" fill="#EFE3DC" style="animation-delay:1.432s"/>
     <rect class="gs" x="796.4" y="114.4" width="12.7" height="12.7" rx="2.8" fill="#8F3416" stroke="#24120C" stroke-width="1.6" style="animation-delay:1.850s"/>
     <rect class="gs" x="796.4" y="128.9" width="12.7" height="12.7" rx="2.8" fill="#8F3416" stroke="#24120C" stroke-width="1.6" style="animation-delay:1.960s"/>
     <rect class="gs" x="796.4" y="143.4" width="12.7" height="12.7" rx="2.8" fill="#8F3416" stroke="#24120C" stroke-width="1.6" style="animation-delay:2.070s"/>
@@ -475,7 +476,7 @@
     <rect x="884" y="68" width="356" height="52" rx="10" fill="#EFE3DC" fill-opacity="0.55" stroke="#E8D6CC" stroke-width="1.3"/>
     <text x="900" y="101" font-size="22" font-weight="700" fill="#24120C">71</text>
     <text x="1226" y="89" text-anchor="end" font-size="11" font-weight="700" letter-spacing="0.6" fill="#7C6055">TOTAL CONTRIBUTIONS</text>
-    <text x="1226" y="108" text-anchor="end" font-size="11.5" font-weight="400" fill="#7C6055">Dec 28, 2025 – Jan 1, 2027</text>
+    <text x="1226" y="108" text-anchor="end" font-size="11.5" font-weight="400" fill="#7C6055">Dec 28, 2025 – Jan 2, 2027</text>
   </g>
 
   <g class="scard" style="animation-delay:0.85s">
